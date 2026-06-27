@@ -1,0 +1,97 @@
+Student_ID,Student_Name,Gender,Age,Class,Section,City,Attendance,Math,Science,English,Computer,Study_Hours,Parent_Income,Internet,Scholarship,Activity,Teacher_Rating,Admission_Year,Fees_Status,Bus_Service,Library,Total_Marks,Percentage,Grade,Final_Result
+S001,Aarav Sharma,Male,16,11,A,Delhi,89,78,81,75,85,3.5,55000,Yes,No,Sports,4,2024,Paid,Yes,Yes,323,80.75,A,Pass
+S002,Ananya Singh,Female,17,12,B,Lucknow,92,88,84,90,87,4.2,62000,Yes,Yes,Music,5,2024,Paid,No,Yes,354,88.5,A,Pass
+S003,Rohan Verma,Male,16,11,C,Dehradun,75,65,70,68,72,2.5,40000,No,No,Sports,3,2024,Pending,Yes,No,278,69.5,C,Pass
+S004,Priya Joshi,Female,15,10,A,Haldwani,95,91,89,93,96,4.6,70000,Yes,Yes,Dance,5,2023,Paid,No,Yes,368,92,A+,Pass
+S005,Mohit Kumar,Male,17,11,B,Delhi,82,74,69,71,76,4.7,50000,Yes,No,Sports,4,2024,Paid,Yes,Yes,296,74,B,Pass
+S006,Neha Rawat,Female,16,11,A,Haldwani,88,82,79,85,80,4.1,58000,Yes,Yes,Music,4,2024,Paid,No,Yes,334,83.5,A,Pass
+S007,Raj Singh,Male,17,12,C,Lucknow,65,45,52,49,58,1.5,30000,No,No,None,2,2023,Pending,No,No,211,52.75,D,Pass
+S008,Kavya Sharma,Female,16,11,B,Delhi,91,87,90,86,92,4.5,68000,Yes,Yes,Dance,5,2024,Paid,Yes,Yes,354,88.5,A,Pass
+S009,Aman Joshi,Male,15,10,A,Haldwani,77,72,68,70,75,4.6,45000,Yes,No,Sports,3,2023,Paid,Yes,No,287,71.75,B,Pass
+S010,Ritika Verma,Female,16,11,C,Dehradun,90,85,83,88,91,4.3,65000,Yes,Yes,Music,5,2024,Paid,No,Yes,346,86.5,A,Pass
+S011,Aman Joshi,Male,15,10,A,Haldwani,77,72,68,70,75,4.5,45000,Yes,No,Sports,3,2023,Paid,Yes,No,287,71.75,B,Pass
+S012,Pooja,Female,16,11,A,Delhi,85,80,79,84,86,3.8,52000,Yes,No,Dance,4,2024,Paid,Yes,Yes,328,82,A,Pass
+S013,Rahul Kumar,Male,17,12,B,Lucknow,58,40,45,48,50,1.2,28000,No,No,None,2,2023,Pending,No,No,191,47.75,D,Pass
+S014,Sneha Rawat,Female,16,11,A,Haldwani,93,92,91,89,95,6.7,72000,Yes,Yes,Dance,5,2024,Paid,No,Yes,365,91.25,A+,Pass
+S015,Vikas Sharma,Male,15,10,B,Delhi,80,76,74,72,78,4.6,50000,Yes,No,Sports,4,2023,Paid,Yes,Yes,302,75.5,B,Pass
+S016,Kiran Joshi,Female,16,11,C,Dehradun,88,84,81,86,90,4.4,63000,Yes,Yes,Music,5,2024,Paid,No,Yes,339,84.75,A,Pass
+S017,Rohit Kumar,Male,17,12,A,Lucknow,72,68,66,65,70,2.8,42000,No,No,Sports,3,2023,Pending,Yes,No,271,67.75,C,Pass
+S018,Megha Sharma,Female,16,11,B,Haldwani,94,93,90,92,95,5.5,75000,Yes,Yes,Dance,5,2024,Paid,No,Yes,369,92.25,A+,Pass
+S019,Aditya Verma,Male,15,10,A,Delhi,84,79,77,75,82,3.2,51000,Yes,No,Sports,4,2023,Paid,Yes,Yes,315,78.75,B,Pass
+S020,Riya Singh,Female,16,11,C,Dehradun,89,86,84,88,91,4.6,66000,Yes,Yes,Music,5,2024,Paid,No,Yes,347,86.75,A,Pass
+S021,Karan Bisht,Male,16,11,A,Delhi,88,80,81,82,84,3.5,54000,Yes,No,Sports,4,2024,Paid,Yes,Yes,331,82.75,A,Pass
+S022,Kunal Rawat,Male,17,12,B,Lucknow,62,50,48,52,55,4.7,32000,No,No,None,2,2023,Pending,No,No,212,53,D,Pass
+S023,Priyanshi,Female,16,11,C,Haldwani,96,94,92,95,97,5.8,80000,Yes,Yes,Dance,5,2024,Paid,No,Yes,377,94.25,A+,Pass
+S024,Ayush Sharma,Male,15,10,A,Delhi,81,75,73,74,79,3.1,49000,Yes,No,Sports,4,2023,Paid,Yes,Yes,303,75.75,B,Pass
+S025,Neha Joshi,Female,16,11,B,Dehradun,90,88,85,89,92,4.7,67000,Yes,Yes,Music,5,2024,Paid,No,Yes,352,88,A,Pass
+S026,Rahul Kumar,Male,17,12,B,Lucknow,58,40,45,48,50,1.2,28000,No,No,None,2,2023,Pending,No,No,191,47.75,D,Pass
+S027,Ritika Sharma,Female,16,11,A,Haldwani,92,90,89,91,94,7.7,71000,Yes,Yes,Dance,5,2024,Paid,No,Yes,362,90.5,A+,Pass
+S028,Aman Verma,Male,15,10,C,Delhi,79,72,70,74,76,2.9,47000,Yes,No,Sports,3,2023,Paid,Yes,No,295,73.75,B,Pass
+S029,Pooja Rawat,Female,16,11,B,Dehradun,91,89,86,90,93,4.8,68000,Yes,Yes,Music,5,2024,Paid,No,Yes,356,89,A,Pass
+S030,Rohit Singh,Male,17,12,A,Lucknow,55,42,44,46,48,1.5,26000,No,No,Sports,2,2023,Pending,No,No,187,46.75,D,Pass
+S031,Rahul Kumar,Male,17,12,A,Delhi,91,85,78,82,55,1.5,Yes,Yes,Yes,Music,7,2024,Paid,Yes,Yes,336,84,A,Pass
+S032,Pooja Singh,Female,16,11,B,Lucknow,88,92,84,90,44,1.5,Yes,No,No,Sports,5,2024,Paid,No,No,354,88.5,A,Pass
+S033,Aman Verma,Male,15,10,C,Haldwani,76,68,70,72,66,1.5,No,Yes,Yes,Dance,6,2024,Pending,Yes,Yes,286,71.5,B,Pass
+S034,Neha Joshi,Female,17,12,A,Dehradun,95,89,91,88,76,1.5,Yes,No,No,Sports,5,2023,Paid,No,Yes,363,90.75,A+,Pass
+S035,Rohan Sharma,Male,16,11,B,Delhi,82,74,71,69,76,1.5,No,Yes,No,Music,5,2024,Paid,Yes,Yes,296,74,B,Pass
+S036,Priya Gupta,Female,16,11,A,Lucknow,87,85,44,82,56,1.6,Yes,No,Yes,Sports,6,2024,Paid,No,No,298,74.5,B,Pass
+S037,Amit Rawat,Male,17,12,C,Haldwani,78,66,70,72,56,5.2,No,No,No,Dance,7,2023,Pending,No,Yes,286,71.5,B,Pass
+S038,Kajal Singh,Female,16,11,B,Delhi,92,95,89,91,45,2.5,Yes,No,Yes,Sports,8,2024,Paid,Yes,No,367,91.75,A+,Pass
+S039,Ravi Kumar,Male,17,12,A,Dehradun,81,74,68,70,45,2.5,Yes,No,No,Music,5,2023,Paid,Yes,Yes,293,73.25,B,Pass
+S040,Anjali Verma,Female,15,10,C,Lucknow,89,84,88,85,77,2.5,Yes,No,No,Sports,4,2024,Paid,No,No,346,86.5,A,Pass
+S041,Deepak Joshi,Male,16,11,B,Haldwani,77,69,72,68,67,2.5,No,No,No,Dance,5,2023,Paid,Yes,Yes,286,71.5,B,Pass
+S042,Sneha Rawat,Female,17,12,A,Delhi,94,96,92,90,56,6.6,Yes,Yes,Yes,Sports,6,2024,Paid,Yes,No,372,93,A+,Pass
+S043,Mohit Kumar,Male,16,11,C,Dehradun,83,76,74,72,45,5.5,No,Yes,No,Music,7,2023,Pending,No,Yes,305,76.25,B,Pass
+S044,Ritika Sharma,Female,17,12,A,Lucknow,90,88,86,89,67,6.6,Yes,Yes,Yes,Sports,5,2024,Paid,No,Yes,353,88.25,A,Pass
+S045,Vikas Singh,Male,16,11,B,Haldwani,65,58,60,62,56,7.7,No,Yes,Yes,Dance,5,2023,Paid,Yes,Yes,245,61.25,C,Pass
+S046,Pooja Gupta,Female,17,12,A,Delhi,91,90,89,92,56,6.7,Yes,Yes,Yes,Sports,5,2024,Paid,No,No,362,90.5,A+,Pass
+S047,Rohan Sharma,Male,17,12,A,Delhi,91,85,78,82,56,5.6,Yes,No,Yes,Music,6,2023,Pending,Yes,Yes,336,84,A,Pass
+S048,Aarti Joshi,Female,16,11,B,Dehradun,88,84,86,87,67,4.5,Yes,Yes,Yes,Sports,7,2024,Paid,No,Yes,345,86.25,A,Pass
+S049,Manish Verma,Male,17,12,C,Lucknow,72,68,70,69,65,4.5,No,No,Yes,Dance,5,2023,Paid,Yes,Yes,279,69.75,C,Pass
+S050,Kiran Singh,Female,16,11,A,Haldwani,95,93,91,94,54,5.6,Yes,Yes,Yes,Sports,6,2024,Paid,No,Yes,373,93.25,A+,Pass
+S051,Ajay Kumar,Male,17,12,B,Delhi,84,80,76,78,45,5.6,No,Yes,No,Music,4,2024,Paid,Yes,No,318,79.5,B,Pass
+S052,Nidhi Sharma,Female,16,11,C,Haldwani,89,87,90,88,34,5.6,Yes,Yes,No,Sports,5,2023,Pending,No,Yes,354,88.5,A,Pass
+S053,Vivek Rawat,Male,17,12,A,Haldwani,75,71,69,73,67,5.6,No,Yes,No,Dance,6,2024,Paid,No,Yes,288,72,B,Pass
+S054,Sonia Verma,Female,16,11,B,Dehradun,93,91,92,94,78,5.6,Yes,Yes,Yes,Sports,7,2023,Paid,Yes,No,370,92.5,A+,Pass
+S055,Arjun Kumar,Male,17,12,C,Lucknow,68,65,61,64,78,5.6,No,No,Yes,Music,8,2024,Paid,No,Yes,258,64.5,C,Pass
+S056,Meena Joshi,Female,16,11,A,Delhi,90,89,88,91,87,5.6,Yes,No,Yes,Sports,6,2023,Pending,No,Yes,358,89.5,A,Pass
+S057,Raj Singh,Male,17,12,B,Haldwani,82,79,75,77,67,5.6,No,No,Yes,Dance,5,2024,Paid,No,Yes,313,78.25,B,Pass
+S058,Priya Rawat,Female,16,11,C,Dehradun,86,84,83,85,67,5.6,Yes,No,Yes,Sports,6,2023,Paid,Yes,No,338,84.5,A,Pass
+S059,Ankit Sharma,Male,17,12,A,Delhi,91,88,87,89,67,5.6,Yes,No,No,Music,5,2024,Paid,No,Yes,355,88.75,A,Pass
+S060,Kajal Verma,Female,16,11,B,Lucknow,88,85,84,86,56,5.6,No,No,No,Dance,3,2023,Pending,No,No,343,85.75,A,Pass
+S061,Aditi Sharma,Female,16,11,A,Delhi,92,89,91,88,56,5.6,Yes,Yes,Yes,Sports,3,2024,Paid,Yes,Yes,360,90,A+,Pass
+S062,Rohan Verma,Male,17,12,B,Lucknow,78,74,71,76,45,5.6,No,Yes,No,Sports,5,2024,Paid,No,No,299,74.75,B,Pass
+S063,Priyanshu Kumar,Male,15,10,C,Haldwani,85,80,78,82,67,5.6,Yes,Yes,Yes,Music,7,2024,Pending,Yes,Yes,325,81.25,A,Pass
+S064,Sneha Joshi,Female,16,11,A,Dehradun,90,88,87,91,88,5.6,Yes,Yes,No,Sports,8,2023,Paid,No,No,356,89,A,Pass
+S065,Ankit Rawat,Male,17,12,B,Delhi,65,58,60,62,77,5.6,No,Yes,Yes,Dance,9,2024,Paid,Yes,Yes,245,61.25,C,Pass
+S066,Pooja Verma,Female,16,11,C,Haldwani,88,85,84,86,66,5.6,Yes,No,Yes,Sports,8,2024,Paid,No,Yes,343,85.75,A,Pass
+S067,Rajat Singh,Male,17,12,A,Lucknow,81,77,75,79,55,5.6,No,Yes,Yes,Music,7,2023,Pending,No,Yes,312,78,B,Pass
+S068,Kritika Sharma,Female,15,10,B,Haldwani,94,92,90,93,45,5.6,Yes,No,No,Sports,6,2024,Paid,Yes,No,369,92.25,A+,Pass
+S069,Deepak Kumar,Male,16,11,C,Delhi,72,69,67,70,45,5.6,No,Yes,No,Dance,5,2023,Paid,Yes,Yes,278,69.5,C,Pass
+S070,Nisha Rawat,Female,17,12,A,Dehradun,89,86,88,90,67,5.6,Yes,No,No,Sports,5,2024,Paid,No,Yes,353,88.25,A,Pass
+S071,Vivek Joshi,Male,16,11,B,Lucknow,83,79,76,80,77,5.6,Yes,Yes,No,Music,4,2023,Paid,Yes,Yes,318,79.5,B,Pass
+S072,Megha Singh,Female,17,12,C,Haldwani,91,89,90,92,77,5.6,Yes,Yes,No,Sports,4,2024,Paid,Yes,Yes,362,90.5,A+,Pass
+S073,Rahul Kumar,Male,15,10,A,Delhi,77,72,70,74,67,5.6,No,No,No,Dance,4,2023,Pending,No,No,293,73.25,B,Pass
+S074,Sakshi Verma,Female,16,11,B,Dehradun,95,94,93,96,67,5.6,Yes,No,No,Sports,4,2024,Paid,No,Yes,378,94.5,A+,Pass
+S075,Arjun Singh,Male,17,12,C,Lucknow,68,61,59,64,56,5.6,No,No,Yes,Music,4,2023,Paid,Yes,Yes,252,63,C,Pass
+S076,Neha Sharma,Female,16,11,A,Haldwani,90,88,55,89,56,5.6,Yes,No,Yes,Sports,5,2024,Paid,No,No,322,80.5,A,Pass
+S077,Rohit Kumar,Male,17,12,B,Delhi,84,80,78,81,78,5.6,No,Yes,Yes,Dance,5,2023,Pending,Yes,Yes,323,80.75,A,Pass
+S078,Priya Joshi,Female,16,11,C,Dehradun,88,86,84,87,72,5.6,Yes,Yes,No,Sports,5,2024,Paid,No,Yes,345,86.25,A,Pass
+S079,Amit Verma,Male,17,10,A,Lucknow,74,69,66,71,32,5.6,No,Yes,No,Music,5,2023,Paid,Yes,Yes,280,70,B,Pass
+S080,Riya Sharma,Female,17,12,B,Haldwani,93,91,90,94,33,5.6,Yes,Yes,No,Sports,5,2024,Paid,No,No,368,92,A+,Pass
+S081,Manoj Kumar,Male,16,11,C,Delhi,79,75,73,77,44,5.6,No,Yes,No,Dance,5,2024,Paid,Yes,Yes,304,76,B,Pass
+S082,Kajal Singh,Female,17,12,A,Dehradun,92,90,89,93,55,5.6,Yes,Yes,No,Sports,5,2023,Pending,No,No,364,91,A+,Pass
+S083,Ankit Rawat,Male,17,12,B,Delhi,65,58,60,62,66,5.6,No,Yes,No,Music,5,2024,Paid,No,Yes,245,61.25,C,Pass
+S084,Pallavi Verma,Female,16,11,C,Lucknow,87,84,82,85,77,5.6,Yes,Yes,No,Sports,5,2023,Paid,Yes,No,338,84.5,A,Pass
+S085,Raj Kumar,Male,15,10,A,Haldwani,76,71,69,73,88,5.6,No,Yes,No,Dance,6,2024,Paid,No,Yes,289,72.25,B,Pass
+S086,Simran Joshi,Female,16,11,B,Delhi,91,89,88,90,54,5.6,Yes,Yes,No,Dance,7,2023,Pending,No,No,358,89.5,A,Pass
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
