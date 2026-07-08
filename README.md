@@ -14,6 +14,13 @@ This Power BI dashboard provides a comprehensive analysis of student academic pe
 * **Demographics:** Females represent the vast majority of the student population (**95.65%**) in this dataset, indicating a highly specific student distribution.
 * **Internet Availability:** Students with active internet access show significantly better performance metrics and engagement compared to those without it.
 
-##  Repository Structure
-* `Student_Performance_Data.xlsx` - Cleaned & structured source dataset
-* `Education_Student_Dashboard.pbix` - Power BI Desktop file containing the 3-page interactive dashboard (Overview, Demographics, and Performance)
+## 📈 Complete Dashboard Interface (All Pages in Order)
+
+### Page 1: Performance Overview
+![Overview Page](Overview.png.jpeg)
+
+### Page 2: Student Demographics
+![Demographics Page](Demographics.png.jpeg)
+
+### Page 3: Academic Performance Deep-Dive
+![Performance Page](Performance.png.jpeg)
